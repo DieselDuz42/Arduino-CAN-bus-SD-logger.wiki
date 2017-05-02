@@ -1,6 +1,6 @@
 # ElecFreaks CAN bus shield
 
-Model number: 
+Model number: EF02037
 
 Currently own, haven't tested.
 
