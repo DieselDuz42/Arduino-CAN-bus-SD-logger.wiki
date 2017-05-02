@@ -1,4 +1,6 @@
-#ElecFreaks CAN bus shield
+# ElecFreaks CAN bus shield
+
+Model number: 
 
 Currently own, haven't tested.
 
@@ -9,7 +11,7 @@ Purchased from [Aliexpress](https://www.aliexpress.com/item/ElecFreaks-EF02037-C
 [Manufacturer Wiki](http://www.elecfreaks.com/wiki/index.php?title=CAN-BUS_Shield)  
 
 
-##Features
+## Features
     Implements CAN V2.0B at up to 1 Mb/s
     SPI Interface up to 10 MHz
     Ariduino/ Freaduino Completely compatible

@@ -1,16 +1,29 @@
-#RobotDyn CAN bus Shield  
+# RobotDyn CAN bus Shield  
 
-Currently own, this is my main board partly due to it being my first board. Second it supports full speed writing to SD card with the SDFat library.
+Model number: none listed online yet.
+
+Currently own, this is my main board partly due to it being my first board. Second it supports full speed writing to SD card with the SDFat library. I do know that the serial connection is different than what the other boards I have. I will post the pinout at a later time.
 
 Purchased From [Aliexpress](https://www.aliexpress.com/item/CAN-BUS-Shield-for-Arduino/32569554666.html)  
 
-[Manufacturer page (english)]{http://robotdyn.com/catalog/shields/can_bus_shield_for_arduino/)  
+[Manufacturer page (english)](http://robotdyn.com/catalog/shields/can_bus_shield_for_arduino/)  
 
 [Manufacturer page (Russian)](http://robotdyn.ru/catalog/shields/can_bus_shield_for_arduino/)
 
+## Features	
+    CAN V2.0B protocol realization with speed up to 1Mb/s,
+    High SPI interface speed (10MHz),
+    Standard (11bites) and expanded (29bites) data packet,
+    CAN connection through standard 9-terminal D-Sup(male) connector,
+    CAN connection through 2-terminal block for fast connection CANH, CANL wires,
+    LED data indication CAN-BUS,
+    MicroSD-card reader,
+    Connectors for series I2C and serial UART,
+    Connectors for GPS connection. 
+
 Because information on the English site is very lacking I have translated the information from the Russian page and have included it here.
 
-###Information from Russian page  
+### Information from Russian page  
 Controller Area Network CAN is a communication standard intended for communicating the microcontroller and internal devices (ECU) of a car. Essentially, the CAN bus connects all the devices (ECUs) in the vehicle to communicate with each other.
 The CAN-BUS is connected to the car via a standard 9-pin D-Sub connector. To which you can connect the OBD-II cable.
 To work on the CAN-BUS interface, the board has MCP2515 (CAN-controller) and MCP2551 (CAN-transceiver) chips installed.
