@@ -3,4 +3,4 @@ While I own both a Raspberry Pi and an Arduino. I am mainly focusing on the Ardu
 # Arduino Can Bus Adapters
 [[ElecFreaks CAN bus shield|Arduino-ElecFreaks-EF02037-can-bus-shield]]  
 [[RobotDyn CAN bus shield|Arduino-RobotDyn-can-bus-shield]]  
-[[Elecrow CAN bus shield|Arduino-Elecrow-AS54887CA-can-bus-shield]]  
+[[Elecrow CAN bus shield|Arduino-Elecrow-AS54887CAN-can-bus-shield]]  
